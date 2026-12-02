@@ -1,0 +1,4 @@
+Sample_ID,Healthy_Area_px,Lesion_Area_px,Total_Leaf_Area_px,Disease_Severity_Percent
+Healthy_Leaf,55680,0,55680,0.0
+Early_Leaf_Blight,48365,7315,55680,13.14
+Severe_Leaf_Blight,33359,22491,55850,40.27
